@@ -1,0 +1,81 @@
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9fb;
+  color: #2c2c2c;
+  line-height: 1.6;
+}
+
+header {
+  
+  background: linear-gradient(135deg, #0a1f44, #122a57);
+  color: #f9f9fb;
+  text-align: center;
+  padding: 3rem 1rem;
+}
+header h1 {
+  margin: 0;
+  font-size: 3rem;
+  letter-spacing: 1.5px;
+}
+header p {
+  font-size: 1.2rem;
+  opacity: 0.85;
+}
+
+nav {
+  background: #0a1f44;
+  text-align: center;
+  padding: 1rem 0;
+}
+nav a {
+  color: #f0c14b; /* dorado */
+  margin: 0 18px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s, border-bottom 0.3s;
+  border-bottom: 2px solid transparent;
+  padding-bottom: 4px;
+}
+nav a:hover {
+  color: #ffffff;
+  border-bottom: 2px solid #f0c14b;
+}
+
+section {
+  padding: 2rem;
+  max-width: 1100px;
+  margin: auto;
+}
+h2 {
+  color: #122a57;
+  border-left: 5px solid #f0c14b;
+  padding-left: 10px;
+  margin-bottom: 1.5rem;
+}
+
+.card {
+  background: #ffffff;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+  border: 1px solid #eee;
+}
+.card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+footer {
+  background: #122a57;
+  color: #f9f9fb;
+  text-align: center;
+  padding: 1.5rem 0;
+  margin-top: 3rem;
+  font-size: 0.95rem;
+  letter-spacing: 1px;
+  border-top: 3px solid #f0c14b;
+}
